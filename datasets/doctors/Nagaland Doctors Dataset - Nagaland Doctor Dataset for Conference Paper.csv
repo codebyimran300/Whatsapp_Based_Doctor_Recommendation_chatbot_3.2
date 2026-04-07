@@ -1,0 +1,9 @@
+Column Name,Data Type,Purpose in your Paper's Methodology
+Doctor_Name,String,The identifier returned to the user via WhatsApp.
+Standardized_Specialty,String,"Crucial for γR (Relevance). This must contain strict, single-word categories that perfectly match your NLP classifier's output (e.g., Cardiology, Dermatology, Orthopedics, Neurology, General Medicine). Do not use academic titles or abbreviations."
+Experience_Years,Integer,"Crucial for βE (Experience). You need a numerical value (e.g., 5, 12, 25) so your system can apply the Min-Max normalization (E^) you defined in the paper."
+Hospital_Name,String,Gives the patient the physical location to visit in the WhatsApp response.
+City_District,String,"A clean string (e.g., ""Dimapur"", ""Kohima"", ""Mokokchung"") to provide regional context."
+State,String,"Set all to ""Nagaland"" so it merges cleanly with your Assam dataset."
+Latitude (Optional but Highly Recommended),Float,"Crucial for αP (Proximity). If you want to mathematically calculate distance between the patient and the doctor, using exact GPS coordinates allows you to use the Haversine formula to compute true geographic proximity."
+Longitude (Optional but Highly Recommended),Float,Pairs with Latitude for proximity calculations.

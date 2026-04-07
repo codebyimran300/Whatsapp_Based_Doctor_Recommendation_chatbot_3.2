@@ -1,0 +1,333 @@
+Doctor_Name,Standardized_Specialty,Experience_Years,Hospital_Name,City_District,State,Latitude,Longitude 
+Dr. Victor N.C.,Public Health,16,CHC Noklak,Noklak,Nagaland,26.1972,95.0314
+Dr. Toshi Jamir,General Medicine,27,CHC Noklak,Noklak,Nagaland,26.1972,95.0314
+Dr. Benjung Lam,General Medicine,6,CHC Noklak,Noklak,Nagaland,26.1972,95.0314
+Dr. Chongya,General Medicine,6,CHC Noklak,Noklak,Nagaland,26.1972,95.0314
+Dr. Chongkoi,General (MBBS),6,CHC Noklak,Noklak,Nagaland,26.1972,95.0314
+Dr. Meyachungla Jamir,Homoeopathy (AYUSH),6,Integrated Ayush Hospital,Noklak,Nagaland,26.1981,95.0311
+Dr. Amongba Lima,General (AYUSH),6,Integrated Ayush Hospital,Noklak,Nagaland,26.1981,95.0311
+Dr. Wothungo C. Kikon,General (AYUSH),6,Integrated Ayush Hospital,Noklak,Nagaland,26.1981,95.0311
+Dr. Kumkiuba,District Epidemiologist,6,District Health Society,Noklak,Nagaland,26.1972,95.0314
+Dr. Martha,General Physician,21,CMO Office,Kiphire,Nagaland,25.8906,94.7865
+Dr. C. Watshutho Nyuthe,General Physician,16,District Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Holiba A. Anar,General Physician,17,District Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Chukusie,General Physician,6,PHC (CMO Office Pool),Kiphire,Nagaland,25.8906,94.7865
+Dr. Lawrence,General Physician,6,District Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Talitoba,Paediatrician,30,Civil Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Visazotuo Yano,General Surgery,17,CHC Pungro,Kiphire,Nagaland,25.8906,94.7865
+Dr. Yetovi,Obstetrician & Gynaecologist,21,District Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Imnamreren Phom,General Physician / Gynaecologist,24,District Hospital Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Vickey Katheria,General & Colorectal Surgeon,13,Private Clinic / Kiphire,Kiphire,Nagaland,25.8906,94.7865
+Dr. Tinurenla,General Medicine (MBBS),21,CMO Office,Kiphire,Nagaland,25.8906,94.7865
+Dr. K. Pewezo Khalo,General Physician,27,CMO Office,Kiphire,Nagaland,25.8906,94.7865
+Dr. Hedungkiebe,General (MBBS),16,District Tuberculosis Centre,Kiphire,Nagaland,25.8906,94.7865
+Dr. H. Kumar,General Medicine,11,Dr H Kumar Clinic,Kiphire,Nagaland,25.8906,94.7865
+Dr. Shubam,General Practioner,11,Shubam Medical,Kiphire,Nagaland,25.8906,94.7865
+Dr. Yanrenthung,Gynecology,22,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Reho,General Surgery,16,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Lanu Chuba,General Medicine,13,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Tritingla Sangtam,Gynecology,11,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Tentenok Jamir,General Surgery,11,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Sangtam T. Panjung,Pediatrics,37,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Chimkila Yimchunger,General Medicine,14,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. Kaveri Das,Orthodontist,11,Chanakya Dental Clinic,Tuensang,Nagaland,26.2704,94.8317
+Dr. Pranjal,Orthodontist,9,Chanakya Dental Clinic,Tuensang,Nagaland,26.2704,94.8317
+Dr. C. Manpa Phom,General Physician,11,Private Practitioner,Tuensang,Nagaland,26.2704,94.8317
+Dr. Tiakumzuk,General Medicine,11,CHC Longkhim,Tuensang,Nagaland,26.1969,94.7397
+Dr. I Temsu Longkumer,General Medicine,16,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr Biswajit,Dental Surgeon,9,District Hospital Tuensang,Tuensang,Nagaland,26.2704,94.8317
+Dr. John,General Medicine,11,Nodal Medical Office,Tuensang,Nagaland,26.2704,94.8317
+Dr. Atele,General Physician,6,Private Practice,Tuensang,Nagaland,26.2704,94.8317
+Dr. T. Wilson,Pediatrics / TB Specialist,11,District TB Centre Shamator,Shamator,Nagaland,26.0673,94.8793
+Dr. Imlijungshi,Pediatrics / General Medicine,11,CHC Shamator,Shamator,Nagaland,26.0673,94.8793
+Dr. Victor,General Medicine,6,CHC Shamator,Shamator,Nagaland,26.0673,94.8793
+Dr. Tiakumzuk,General Medicine,11,CHC Shamator,Shamator,Nagaland,26.0673,94.8793
+Dr. Mhathung,Dental Surgeon,9,CHC Shamator,Shamator,Nagaland,26.0673,94.8793
+Dr. Imlitemsu Ozukum,Public Health,11,CMO Office (Supervises Shamator),Shamator,Nagaland,26.0673,94.8793
+Dr. W.C. Tungoi,Medical Superintendent,16,District Hospital,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Akaho Awomi,Pediatrics,11,District Hospital,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Wobemo,Orthopaedic,11,District Hospital,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Aaron,General Physician,11,District Hospital,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Hoito Sema,General Medicine,11,CMO Office,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Nitovi Shikhu,Junior Specialist,32,Aghunato CHC,Aghunato,Nagaland,26.0469,94.7571
+Dr. Viholi,General Physician,11,Aghunato CHC,Aghunato,Nagaland,26.0469,94.7571
+Dr. Philip,General Physician,11,Pughoboto CHC,Pughoboto,Nagaland,25.7958,94.2253
+Dr. Khelito Zhimomi,General Physician,31,Private Clinic,Zunheboto,Nagaland,25.9667,94.5167
+Dr. M. Yanthan,General Physician,31,Private Clinic,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Rajib Sah,Pediatrician,14,Private Practice,Zunheboto,Nagaland,25.9667,94.5167
+Dr. S. Debnath,General Physician,14,Private Clinic,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Deepika Jain,Pediatrician,14,Private Practice,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Akahoto,General Medicine,11,Dr. Akahoto Clinic,Zunheboto,Nagaland,25.9723,94.5155
+Dr. Henoto K. Yeptho,General Physician,6,Urban PHC,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Shibil Bashid T.,Ayurvedic Doctor,6,Private Practice,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Amar Kawale,Ayurvedic Doctor,9,Amar Polyclinic,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Nayan Khekade,Ayurvedic Doctor,9,Private Practice,Zunheboto,Nagaland,25.9667,94.5167
+Dr Alemwabang Aier,Public Health,11,CMO Office,Zunheboto,Nagaland,25.9667,94.5167
+Dr. N. Zhimomi,Periodontics / Implantology,21,Zhimodentist Clinic,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Y Rochill,Obstetrics & Gynecology,13,Y Rochill Hospital,Zunheboto,Nagaland,25.9667,94.5167
+Dr. Tokugha Rochill,Gynaecology & Obstetrics,11,Private Practice,Aghunato,Nagaland,26.0469,94.7571
+Dr. P. Medemmayang,General Surgery,25,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Atemla Tinu,Obstetrics & Gynecology,20,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Chubasanen Tushi,General Surgery,20,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Meyielhi Kapfo,Obstetrics & Gynecology,16,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Kilangwabang Pongener,Internal Medicine,21,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Ademla,Pediatrics,21,Mokokchung Civil Hospital,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Chubala,Pediatrics,15,Mokokchung Civil Hospital,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Akum Temjen,Pediatrics and Epidemiologist ,11,Mokokchung DSU,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Limatula Aier,Pediatrics,26,IDSP Mokokchung,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Chubatemsu,Pulmonology,32,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Seyiekhrietuo Rutsa,Pediatrics,20,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Chaie Buchem,Dermatology,12,IMDH,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Gnanaraj Jesudian,Urology,41,Anava Hospital,Settsu,Nagaland,26.34,94.49
+Dr. Menang,Pediatrics,13,Impur Christian Hospital,Impur,Nagaland,26.43,94.53
+Dr. S. S. Akaba Longchar,General Practitioner,41,Impur Christian Hospital,Impur,Nagaland,26.43,94.53
+Dr. Tia Imtisangla,General Medicine,16,Private Clinic,Arkong,Nagaland,26.325,94.51
+Dr. Gautam Das,General Medicine,18,Private Clinic,Arkong,Nagaland,26.325,94.51
+Dr. Funitchiba Longchar,Dentistry,5,Private Clinic,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Marina,General Medicine,23,Changtongya CHC,Changtongya,Nagaland,26.5414,94.6756
+Dr. Supongmenla,General Medicine,8,Tuli CHC,Tuli,Nagaland,26.6575,94.6464
+Dr. Tiasunep,General Medicine,10,Mangkolemba CHC,Mangkolemba,Nagaland,26.2428,94.3164
+Dr. Aoyimsen Jamir,Veterinary Science,16,The Mission Clinic,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Imtisongzung Ozukum,Dentistry,13,Family care dental and Medical Clinic,Mokokchung,Nagaland,26.3195,94.5232
+Dr. Imsu,Ophthalmology,16,Lemjen Hospital,Mokokchung,Nagaland,26.3262,94.5126
+Dr. J. T. Walling,Obstetrics & Gynecology,26,Woodland Nursing Home,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Rongsennungla,Pediatrician,15,Tsurangkong PHC,Mokokchung,Nagaland,26.3262,94.5126
+Dr. Imo Imchen,Pediatrician,16,Chuchuyimlang Primary Health Centre (PHC),Chuchuyimlang,Nagaland,26.458,94.639
+Dr. Subhajeet Dey,General Surgery,28,NIMSR / Teaching Hospital,Kohima,Nagaland,25.69° N,94.12° E
+Dr. Nilokali Chishi,General Surgery,12,NIMSR / Teaching Hospital,Kohima,Nagaland,25.69° N,94.12° E
+Dr. Loreno E Enny,General Surgery,9,NIMSR / Teaching Hospital,Kohima,Nagaland,25.69° N,94.12° E
+Dr. Mhashevisu Sothu,General Surgery,7,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.67° N,94.10° E
+Dr. Moatemjen Ozukum,General Surgery,7,NIMSR / Teaching Hospital,Kohima,Nagaland,25.69° N,94.12° E
+Dr. Angvito Zhimomi,General Surgery,6,NIMSR / Teaching Hospital,Kohima,Nagaland,25.69° N,94.12° E
+Dr. G. Thong,Orthopaedic Surgery,28,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.67° N,94.10° E
+Dr. K. Keditsu,Gynaecology,37,Putuonuo Nursing Home,Kohima,Nagaland,25.67° N,94.11° E
+Dr. Khrienuo John,Obstetrician and Gynaecologist,20,Bethel Medical Centre,Kohima,Nagaland,25.68° N,94.10° E
+Dr. Kevi Linyii,Obstetrics & Gynaecology,15,GIVF Nursing Home,Kohima,Nagaland,25.68° N,94.11° E
+Dr. Ramheigum Dipeing,Cardiology and General Medicine.,20,Dipeing Medical Clinic,Kohima,Nagaland,25.67° N,94.11° E
+Dr. Watsutho Nyuthe,General Medicine,16,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Khriemenuo,Pediatrics,15,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Ruben Ghatani,Anesthesiology,11,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Abi K. Angami,Obstetrics & Gynecology,20,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Imotemsu,Obstetrics & Gynecology,16,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. N. Azo Louis Kharutso,Obstetrics & Gynecology,21,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Bernard Amer,General Surgery,21,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Mhashevisu,General Surgery,15,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Khriezotuonuo Zatsu,General Surgery,11,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Sedengulie Angami,Pediatric Surgery,33,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Temsula Alinger,Urology,16,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Zuchamo Patton,General Surgery,18,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Shirley Leivou,Oncology,14,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Visietsolic Vupru,Orthopedics,21,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. S. Yingnei Konyak,ENT,13,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Vikuto A Wotsa,General Medicine,19,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Vezokholu,General Surgery,15,Naga Hospital Authority (NHAK),Kohima,Nagaland,25.6655,94.1025
+Dr. Tseilhoutuo Rhütso,General & Laparoscopic Surgery,29,KOHIMAS Hospital,Kohima,Nagaland,25.6798,94.1087
+Dr. Keneilhoulie Medom,General Medicine,21,KOHIMAS Hospital,Kohima,Nagaland,25.6798,94.1087
+Dr. K. Sekhose,Public Health & Epidemiology,16,KOHIMAS Hospital,Kohima,Nagaland,25.6798,94.1087
+Dr. Atoshe Sumi,Obstetrics & Gynecology,12,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Dennis,Pediatrics,11,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Pratibha Pasari Agarwal,"Obstetrics, Gynecology & Infertility Specialist",15,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Kezhaletuo Zutso,Dermatology,16,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Dannise Mozhui,Pediatrics,12,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Chothayi Nienu,General Medicine,16,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Imolemla Longkumer,General Medicine,11,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Joel Ngully,General Practitioner,12,Oking Hospital,Kohima,Nagaland,25.6723,94.1056
+Dr. Kezhalezo Angami,General Medicine,16,Bethel Medical Centre,Kohima,Nagaland,25.667,94.103
+Dr. Kezevituo Keditsu,Obstetrics & Gynecology,31,Putuonuo Hospital,Kohima,Nagaland,25.6701,94.1012
+Dr. Keduovinuo Keditsu,Surgical Oncology,13,Putuonuo Hospital,Kohima,Nagaland,25.6701,94.1012
+Dr. Neilakuo Kire,Orthopaedics & Spine,12,Putuonuo Hospital,Kohima,Nagaland,25.6701,94.1012
+Dr. Thejavinuo Keditsu,Obstetrics & Gynecology,14,Putuonuo Hospital,Kohima,Nagaland,25.6701,94.1012
+Dr. K.V. Jaya Prakash,Orthopaedics,23,K.P. Bethesda Hospital,Kohima,Nagaland,25.6605,94.1005
+Dr. Matsungla Angami,General Medicine,17,K.P. Bethesda Hospital,Kohima,Nagaland,25.6605,94.1005
+Dr. Piyush Bawane,Internal Medicine,14,K.P. Bethesda Hospital,Kohima,Nagaland,25.6605,94.1005
+Dr. Dietho-o Angami,General Medicine,22,Dietho Clinic (Midland),Kohima,Nagaland,25.664,94.101
+Dr. Thejasevi,ENT (Otorhinolaryngology),11,The ENT Point (Bayavü),Kohima,Nagaland,25.685,94.11
+Dr. P. Chakrabarti,Homeopathy,26,Remedy Homeo Clinic,Kohima,Nagaland,25.666,94.104
+Dr. Lolekhol,General Medicine,15,CHC Viswema,Viswema,Nagaland,25.56,94.15
+Dr. Thinuohiezo,General Medicine,12,CHC Chiephobozou,Chiephobozou,Nagaland,25.75,94.15
+Dr. Thejavinuo,General Medicine,10,PHC Zhadima,Zhadima,Nagaland,25.8,94.12
+Dr. Kethosielie,General Medicine,6,PHC Sechu,Sechu,Nagaland,25.68,94.05
+Dr. Medozhazo Rupreo,General Medicine,7,UPHC Porter Lane,Kohima,Nagaland,25.67,94.105
+Dr. Kuotho T. Nyuwi,General Surgery,10,NIMSR / Teaching Hospital,Kohima,Nagaland,25.65,94.11
+Dr. John Kent,General Medicine,14,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Asano,General Medicine,24,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Vijoho Sakhrie,General Medicine,14,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Tikeya Kez,General Medicine,10,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Dikhan Kath,Dental Surgeon,12,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Ketho,Dentist,9,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Neiphrelie,Dental Surgeon,19,CHC Tseminyu,Tseminyu,Nagaland,25.92,94.22
+Dr. Meriyeni R. Ovung,General Medicine,10,PHC Chunlikha,Tseminyu,Nagaland,25.961,94.185
+Dr. Cheyale Kath,General Medicine,8,PHC Chunlikha,Tseminyu,Nagaland,25.961,94.185
+Dr. Hyunilo Tep,AYUSH (Medicine),7,PHC Chunlikha,Tseminyu,Nagaland,25.961,94.185
+Dr. Victoria Seb,General Medicine,10,PHC Tesophenyu,Tseminyu,Nagaland,26.04,94.25
+Dr. Felicita Magh,AYUSH (Medicine),6,PHC Kandinu,Tseminyu,Nagaland,25.88,94.23
+Dr. Chenole Magh,AYUSH (Medicine),7,PHC Rumesinyu,Tseminyu,Nagaland,25.94,94.2
+Dr. Jacinta Magh,AYUSH (Medicine),8,PHC Tseminyu Town,Tseminyu,Nagaland,25.9201,94.212
+Dr. Rueben Mammen,General Practice,18,Rapha Clinic,Tseminyu,Nagaland,25.918,94.21
+Dr. Anil Kumar,Senior Cardiologist,25,Rapha Clinic,Tseminyu,Nagaland,25.918,94.21
+Dr. Anandhu Sahadevan,Consultant Surgeon,13,Rapha Clinic,Tseminyu,Nagaland,25.918,94.21
+Dr. N. Mhonchan Kithan,General Medicine,28,Dr. Motsuo Memorial District Hospital,Wokha,Nagaland,26.0966,94.2587
+Dr. Kithan Chibenthung,General Medicine,21,Private Practice,Wokha,Nagaland,26.0966,94.2587
+Dr. Jonsuthung Kithan,General Medicine,25,Mhondamo Memorial Hospital,Wokha,Nagaland,26.103,94.261
+Dr. Chonbeni,Obstetrics & Gynecology,20,Dr. Motsuo Memorial District Hospital,Wokha,Nagaland,26.0966,94.2587
+Dr. Robin Lotha,Public Health / Admin,30,Chief Medical Officer (CMO) Office,Wokha,Nagaland,26.105,94.262
+Dr. K.C. Murry,General Surgery,20,Mhondamo Memorial Hospital,Wokha,Nagaland,26.103,94.261
+Dr. Caroline T,General Medicine,15,Bhandari CHC,Bhandari,Nagaland,26.27,94.35
+Dr. Renpenthung D. Yanthan,General Practice,6,Nyiro PHC,Wokha,Nagaland,26.08,94.24
+Dr. Thungdeno Murry,General Medicine,10,Lakhuti PHC,Lakhuti,Nagaland,26.18,94.28
+Dr. Yanrenthung Jami,Obstetrics & Gynecology,18,Baghty PHC,Baghty,Nagaland,26.22,94.15
+Dr. William Humtsoe,Public Health,35,District Vector Borne Office,Wokha,Nagaland,26.105,94.262
+Dr. Zuchamo Patton,Public Health,15,CMO Office (DPO),Wokha,Nagaland,26.105,94.262
+Dr. Wonuo,General Medicine,8,STI & RTI Clinic,Wokha,Nagaland,26.0966,94.2587
+Dr. Zuchabeni,ENT (Otorhinolaryngology),10,Dr. Motsuo Memorial District Hospital,Wokha,Nagaland,26.0966,94.2587
+Dr. Lanthungo,General Medicine,16,Dr. Motsuo Memorial District Hospital,Wokha,Nagaland,26.0966,94.2587
+Dr. Kethoneiluo,Pediatrics,10,Dr. Motsuo Memorial District Hospital,Wokha,Nagaland,26.0966,94.2587
+Dr. Chundemo Ngullie,General Medicine,12,Bhandari CHC,Bhandari,Nagaland,26.27,94.35
+Dr. Renathung,General Medicine,12,Bhandari CHC,Bhandari,Nagaland,26.27,94.35
+Dr. Lydia,General Medicine,8,Bhandari CHC,Bhandari,Nagaland,26.27,94.35
+Dr. Renponthung Kikon,Obstetrics & Gynecology,24,District Hospital Peren,Peren,Nagaland,25.508,93.738
+Dr. Yetovi,Obstetrics & Gynecology,22,CHC Jalukie,Jalukie,Nagaland,25.5786,93.7258
+Dr. Botoha,General Surgery,18,CHC Jalukie,Jalukie,Nagaland,25.5786,93.7258
+Dr. Ramheigum Dipeing,Cardiology / Gen. Medicine,19,CHC Jalukie / Dipeing Medical,Jalukie,Nagaland,25.5786,93.7258
+Dr. Kidiphrunuo Shuya,Dentistry,10,District Health,Peren,Nagaland,25.508,93.738
+Dr. Angukato Z. Achumi,General Surgery,12,CHC Jalukie,Jalukie,Nagaland,25.5786,93.7258
+Dr. Keyireusap Ndang,General Medicine,8,PHC Mbaulwa,Mbaulwa Village,Nagaland,25.45,93.6
+Dr. Paokhotinlen Singsong,General Medicine,8,PHC Poilwa,Poilwa Village,Nagaland,25.55,93.58
+Dr. Rongsenangla,General Medicine,9,PHC Heningkunglwa,Heningkunglwa,Nagaland,25.65,93.8
+Dr. Rukuto Tetsco,General Medicine,10,PHC Dungki,Dungki Village,Nagaland,25.52,93.7
+Dr. Pangertemsu,Obstetrics & Gynecology,18,District Hospital Phek,Phek,Nagaland,25.758,94.468
+Dr. Shevosa Vese,General Surgery,15,District Hospital Phek,Phek,Nagaland,25.758,94.468
+Dr. Lhishelo Tsuhah,General Medicine,21,CHC Pfutsero,Pfutsero,Nagaland,25.58,94.12
+Dr. Tikiye Kez,General Medicine,10,CHC Pfutsero,Pfutsero,Nagaland,25.58,94.12
+Dr. Bentilo Kath,General Medicine,9,CHC Pfutsero,Pfutsero,Nagaland,25.58,94.12
+Dr. Ketukhrie,Dentistry,8,CHC Pfutsero,Pfutsero,Nagaland,25.58,94.12
+Dr. Aneile,Dentistry,7,CHC Chozuba,Chozuba,Nagaland,25.71,94.23
+Dr. Shevo Hesuh,General Medicine,8,PHC Porba,Phek,Nagaland,25.61,94.2
+Dr. Avile Zao,General Medicine,15,District Hospital Phek,Phek Town,Nagaland,25.758,94.468
+Dr. Ropfüleno Peseyie,Ophthalmology (Eye),14,District Hospital Phek,Phek Town,Nagaland,25.758,94.468
+Dr. Kevisevolie,General Medicine,7,PHC Dzulhami,Dzulhami Village,Nagaland,25.65,94.3
+Dr. Khriesietuonuo Lezietsu,General Medicine,8,PHC Ruzhazo,Ruzhazo Village,Nagaland,25.68,94.35
+Dr. Vizovotuo Lohe,General Medicine,8,PHC Akhegow,Akhegow Village,Nagaland,25.7,94.5
+Dr. Shevo Hesuh,General Medicine,8,PHC Porba,Porba Village,Nagaland,25.61,94.2
+Dr. Kulo,General Medicine,9,PHC Kikruma,Kikruma Village,Nagaland,25.62,94.1
+Dr. Chekrotso,General Practice,15,Hill Pioneers (Private),Chetheba Town,Nagaland,25.6,94.25
+Dr. Supongmenla Walling,Public Health (CMO),25,CMO Office Mon,Mon,Nagaland,26.7525,95.0636
+Dr. K. Sophie,General Surgery,28,District Hospital Mon,Mon,Nagaland,26.7525,95.0636
+Dr. Chingjei Konyak,General Medicine,19,Rapha Hospital,Mon,Nagaland,26.7525,95.0636
+Dr. Chenjei Konyak,General Medicine,16,PHC Phomching,Phomching,Nagaland,26.8,95.1
+Dr. Aman Konyak,Obstetrics & Gynecology,12,District Hospital Mon,Mon,Nagaland,26.7525,95.0636
+Dr. Ajit Kumar,General Medicine,15,CHC Aboi,Aboi,Nagaland,26.6,94.95
+Dr. William,General Medicine,15,CHC Tobu,Tobu,Nagaland,26.35,94.98
+Dr. Shokwang,General Medicine,9,PHC Chen,Chen Town,Nagaland,26.55,95.05
+Dr. Lily,Dentistry,8,Legacy Dental Clinic,Mon,Nagaland,26.7525,95.0636
+Dr. Tingthong N,Pediatrics / Neonatology,10,District Hospital Mon,Mon,Nagaland,26.7525,95.0636
+Dr. Wungyong,General Medicine,14,District Hospital Mon,Mon,Nagaland,26.7525,95.0636
+Dr. L. Chimang,General Medicine,13,District Hospital Mon,Mon,Nagaland,26.7525,95.0636
+Dr. Ngampa Sangme,General Medicine,19,PHC Changlangshu,Changlangshu,Nagaland,26.5,94.9
+Dr. Ponwang K,General Medicine,8,PHC Oting,Oting,Nagaland,26.85,95.08
+Dr. Tseizo Keretsu,General Medicine,11,PHC Naginimora,Naginimora,Nagaland,26.83,94.78
+Dr. Kuotho T-Nyuwi,General Surgery,12,PHC Wakching,Wakching,Nagaland,26.68,94.9
+Dr. Tiasunep,Public Health (CMO),24,CMO Office Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Kibangkumba,General Medicine,22,District Hospital Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Kangyan,Public Health (DCMO),20,District Hospital Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Imtijungshi Aier,Public Health (DPO),14,CMO Office Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Ramheigam,General Medicine,15,District Hospital Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Waulong Phom,General Medicine,10,CHC Yachem,Yachem,Nagaland,26.52,94.82
+Dr. T. Temjen Phom,General Practice,30,Yingli Mission Home,Longleng,Nagaland,26.47,94.8
+Dr. Meren Phom,General Medicine,12,PHC Tamlu,Tamlu,Nagaland,26.6,94.75
+Dr. Wannau Phom,General Medicine,9,PHC Yongnyah,Yongnyah,Nagaland,26.42,94.85
+Dr. S. Imnameren Phom,Obstetrics & Gynecology,18,District Hospital Longleng,Longleng,Nagaland,26.47,94.8
+Dr. Chukhusie Nyuwi,Family Medicine / General Practice (SMO),15,Community Health Centre (CHC) Meluri,Meluri,Nagaland,25.6668,94.8322
+Dr. Visinuo Nyusou,AYUSH (General Medicine),6,Community Health Centre (CHC) Meluri,Meluri,Nagaland,25.6668,94.8322
+Dr. Vizovotuo Lohe,General Practice (Medical Officer),5,PHC Akhegwo,Akhegwo,Nagaland,25.7533,94.8211
+Dr. Rukewe,General Practice (Medical Officer),5,PHC Weziho,Weziho,Nagaland,25.641,94.752
+Dr. Keneisanuo,General Practice (Medical Officer),4,PHC Laruri,Laruri,Nagaland,25.68,94.85
+Dr. Zhoveyo,ENT Specialist / General Practice,8,PHC Kamaleah (Visiting/Attached),Kamaleah,Nagaland,25.66,94.83
+Dr. Jacob Chacko,Paediatric Surgery,38,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Leishiwon Kumrah,Dermatology,26,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Clement Momin,ENT (Otorhinolaryngology),24,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Temsula Alinger,Plastic Surgery,24,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Keith Ingty,Orthopaedics,23,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Sedevi Angami,Gastroenterology,21,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. N. Sezo,General Medicine (SMO),20,CHC Medziphema,Chümoukedima,Nagaland,25.76,93.85
+Dr. Kavito Zhimomi,Paediatrics,16,CHC Niuland,Niuland,Nagaland,25.9,94.05
+Dr. T. Lipoksanen Jamir,Ophthalmology,18,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Augustine Shitiri,Urology,15,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Avitso Liegise,Cardiology (DM),14,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Visietsolie Vupru,Orthopaedics,14,CHC Medziphema,Chümoukedima,Nagaland,25.76,93.85
+Dr. Sulanthung Kikon,Paediatrics,12,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Bendangtoshi Jamir,Obstetrics & Gynaecology,12,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Viya Nagi,Cardiology,10,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Temsutoshi Longkumer,Surgical Oncology,10,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Sr. Rosemary,Palliative Care / Gen. Med,10,Holy Redeemer Health Centre,Chümoukedima,Nagaland,25.825,93.775
+Dr. Sarah,Anaesthesiology,8,CIHSR (Referral Hospital),Chümoukedima,Nagaland,25.805,93.78
+Dr. Asongla Aying Chang,Ophthalmology,8,CHC Medziphema,Chümoukedima,Nagaland,25.76,93.85
+Dr. D. Kapfo,General Medicine (MO),6,PHC Pherima,Chümoukedima,Nagaland,25.72,93.92
+Dr. Caroline,General Medicine (MO),5,PHC Kuhuboto,Niuland,Nagaland,25.85,93.95
+Dr. L. Chem,General Medicine (MO),5,PHC Chumoukedima,Chümoukedima,Nagaland,25.81,93.78
+Dr. Valentina,General Medicine (MO),5,PHC Zuikhu,Chümoukedima,Nagaland,25.74,93.86
+Dr. Lishilo,General Medicine (MO),4,PHC Molvom,Chümoukedima,Nagaland,25.75,93.88
+Dr. Noune,General Medicine (MO),4,PHC Piphema,Chümoukedima,Nagaland,25.7,93.95
+Dr. Toska,General Medicine (MO),4,PHC Singrijan,Chümoukedima,Nagaland,25.83,93.75
+Dr. Kevingulie Khro,Obstetrics & Gynaecology,15,Rev. Zhaviu Khro Memorial,Chümoukedima (Ward 4),Nagaland,25.818,93.77
+Dr. Keveduyi Theyo,Medical Superintendent,28,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Kezevituo Keditsu,Obstetrics & Gynecology,33,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Lhouvizotuo Belho,General Surgery,24,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. S. Imnameren Phom,General Surgery,20,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. K. Shikato Yeptho,General Surgery,18,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. K. Manan Phom,Anesthesiology,19,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Mhonchan Yanthan,Pathology,17,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Seyiekhrietuo Rutsa,Pediatrics,16,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Y. Imlongchaba,Dermatology,15,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Imtiakum,Obstetrics & Gynecology,14,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Obed,Pediatrics,12,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Khriezotuo Paphino,General Medicine,11,District Hospital Dimapur,Dimapur,Nagaland,25.9085,93.733
+Dr. Toboli,General Medicine,10,UPHC Duncan,Dimapur,Nagaland,25.905,93.715
+Dr. Anguto,General Medicine,8,UPHC Burma Camp,Dimapur,Nagaland,25.91,93.75
+Dr. Yanrenthung,Public Health (CMO),26,CMO Office / DH Dimapur,Dimapur,Nagaland,25.914,93.727
+Dr. Antoly Suu,Public Health (DPO),22,CMO Office Dimapur,Dimapur,Nagaland,25.914,93.727
+Dr. Imtiwabang,General Medicine,12,Lions Health Centre,Dimapur,Nagaland,25.914,93.727
+Dr. Keneiteinuo,Homeopathy,9,Homoeopathic Dispensary,Dimapur,Nagaland,25.912,93.728
+Dr. Mechie,General Medicine,10,Urban Leprosy Clinic,Dimapur,Nagaland,25.9085,93.733
+Dr. Sukhato A. Sema,Public Health / Administration,42,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. E. Mhabemo Ovung,Dermatology,37,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Imli Yanger Jamir,Orthopedics,20,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Sashi Walling,Laparoscopic Surgery,16,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Kitaka Sukhato Wotsa,Laparoscopic Surgery,13,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. Utina Kichu,Internal Medicine,11,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Anand Dilip Vakade,Urology,11,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Tepukiel Zaphu,Urology,8,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Mecietuonuo Rutsa,Pulmonology (Chest),5,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Daili Athikho,Cardiology,19,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Renchamo Kikon,Pediatric Surgery,19,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Manong Chowanglim,Nephrology,10,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Penrithung Ezung,Obstetrics & Gynecology,16,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Sentichuba Longchar,Anesthesiology,16,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Renabeni Kikon,Pedodontics (Dental),19,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Mhonthung Murry,Radiodiagnosis,36,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Atsungba Aier,General Surgery,23,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Leonard J. Ezung,Pediatric Surgery,12,Zion Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Sankar Deb Roy,Oncology,10,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Kaushik Subramanian,Surgical Gastroenterology,14,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Suiyibangbe,Plastic & Cosmetic Surgery,9,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Sashi Aier,Orthopedics,12,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Ahuto G. Yeptho,ENT (Otorhinolaryngology),9,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Moatoshi Aier,Pathology,22,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Tsuknung Yanger Aier,Ophthalmology,20,Eden Medical Centre,Dimapur,Nagaland,25.9063,93.7276
+Dr. Dasuk Lang Roy,Neurosurgery,18,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. M. Yanthan,General Medicine,17,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. Zuben,Pediatrics,12,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. Simeon,Neurology,20,Faith Hospital,Dimapur,Nagaland,25.9117,93.7217
+Dr. Victo A. Wotsa,Obstetrics & Gynecology,26,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Ikheto Sema,General Surgery,25,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Arup Kumar Nath,Urology,15,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Y.G. Zhimomi,Pediatrics,13,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Hikoto,General Surgery,22,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Apong,Pediatrics,11,Nikos Hospital,Dimapur,Nagaland,25.9083,93.7153
+Dr. Imli Jamir,Radiodiagnosis,9,Nagaland Multispeciality H&RC,Dimapur,Nagaland,25.91,93.72
+Dr. Chuba Longchar,General Medicine,18,Nagaland Multispeciality H&RC,Dimapur,Nagaland,25.91,93.72
+Dr. Z. Mozhui,General Medicine,16,Metro Hospital,Dimapur,Nagaland,25.91,93.72
+Dr. K. Hesso,General Practice,22,Metro Hospital,Dimapur,Nagaland,25.91,93.72
+Dr. B. K. Sethi,Pediatric Surgery,42,Sanjay Surgicare,Dimapur,Nagaland,25.91,93.73
+Dr. Thono Japheth,General Consultation,12,Dimapur Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
+Dr. Vickey Katheria,General Surgery,13,Dimapur Hospital & Research Centre,Dimapur,Nagaland,25.92,93.75
